@@ -1,0 +1,48 @@
+name: arac_tanima1
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# Sürüm numarasını önceki sürüme göre artırdık (1.0.0+2 oldu).
+version: 1.0.0+3
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.11.1
+  image_picker: ^1.2.4
+  url_launcher: ^6.3.3
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  http: ^1.2.0 # API servisinizdeki 'http' paketini buraya ekledik (eksikti)
+  google_fonts: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  # İkon üretici paketi ekledik
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+  # İkon görselini asset olarak tanımladık
+  assets:
+    - assets/icon/app_icon.jpg
+
+# İkon üretim ayarlarını en alta ekledik
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/app_icon.jpg"
+  adaptive_icon_background: "#02182B"
+  adaptive_icon_foreground: "assets/icon/app_icon.jpg"
